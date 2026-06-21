@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Используем DayNight, чтобы диалоги поддерживали темную тему -->
+    <style name="Theme.ServiceManager" parent="Theme.Material3.DayNight.NoActionBar" />
+</resources>
